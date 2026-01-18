@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Next.js Frontend portifolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+
+<body class="font-sens">
+    <nav class="bg-gradient-to-r from-[#0b1220] to-[#0f1a35] text-white px-6 py-4 fixed w-full">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <h1 class="text-2xl font-bold">
+                <span class="text-purple-500">Dev</span> Portfolio
+            </h1>
+
+
+            <ul class="hidden md:flex space-x-8 text-lg ">
+                <li><a href="#" class="hover:text-purple-400">Home</a></li>
+                <li><a href="#" class="hover:text-purple-400">About</a></li>
+                <li><a href="#" class="hover:text-purple-400">Skills</a></li>
+                <li><a href="#" class="hover:text-purple-400">Projects</a></li>
+                <li><a href="#" class="hover:text-purple-400">Contact</a></li>
+            </ul>
+
+
+
+
+            <div class="hidden md:flex space-x-4 text-xl ">
+                <a href="#" class="hover:text-purple-400 text-xl"><i data-feather="github"></i></a>
+                <a href="#" class="hover:text-purple-400"><i data-feather="linkedin"></i></a>
+                <a href="#" class="hover:text-purple-400"><i data-feather="twitter"></i></a>
+            </div>
+
+            <button id="menu-btn" class="md:hidden">
+                <i data-feather="menu"></i>
+            </button>
+
+
+        </div>
+
+
+
+        <div id="mobile-menu" class="hidden md:hidden mt-4 ">
+            <ul class="flex flex-col space-y-4 text-left text-lg">
+                <li><a href="#" class="hover:text-purple-400">Home</a></li>
+                <li><a href="#" class="hover:text-purple-400">About</a></li>
+                <li><a href="#" class="hover:text-purple-400">Skills</a></li>
+                <li><a href="#" class="hover:text-purple-400">Projects</a></li>
+                <li><a href="#" class="hover:text-purple-400">Contact</a></li>
+            </ul>
+
+            <div class="flex justify-left space-x-6 mt-6 ">
+                <a href="#" class="hover:text-purple-400"><i data-feather="github"></i></a>
+                <a href="#" class="hover:text-purple-400"><i data-feather="linkedin"></i></a>
+                <a href="#" class="hover:text-purple-400"><i data-feather="twitter"></i></a>
+            </div>
+        </div>
+
+    </nav>
+<section class="bg-slate-900 min-h-screen font-sans w-full flex items-center">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+
+    <div class="text-center">
+
+      <!-- Badge -->
+      <button class="bg-gray-700 rounded-full text-gray-300 py-1 px-4 mb-5 text-sm">
+        Welcome To My Portfolio
+      </button>
+
+      <!-- Heading -->
+      <h1 class="font-bold text-white leading-tight
+                 text-4xl sm:text-5xl md:text-6xl lg:text-7xl">
+        Hi, I'm <span class="text-[#9333ea]">Sayid Ahmed</span>
+      </h1>
+
+      <!-- Subtitle -->
+      <h3 class="mt-6 text-gray-300 text-lg sm:text-xl font-semibold">
+        I'm a Full-Stack Developer
+      </h3>
+
+      <!-- Description -->
+      <p class="mt-4 text-gray-400 max-w-2xl mx-auto text-base sm:text-lg">
+        I create engaging, responsive, and user-friendly web experiences
+        with modern technologies and clean code.
+      </p>
+
+      <!-- Buttons -->
+      <div class="mt-8 flex justify-center gap-4">
+        <a href="#projects"
+           class="bg-indigo-500 hover:bg-indigo-600 transition
+                  py-3 px-6 rounded font-semibold text-white">
+          View My Work
+        </a>
+
+        <a href=""
+           class="bg-gray-600 hover:bg-gray-700 transition
+                  py-3 px-6 rounded font-semibold text-white">
+          Contact Me
+        </a>
+      </div>
+
+      <!-- Scroll Down -->
+      <div class="mt-16 flex justify-center text-indigo-500 text-2xl animate-bounce">
+        <a href="#contact">
+          <i class="fa-solid fa-arrow-down"></i>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+    <section class="bg-gray-800 w-full">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="text-center pt-40 pb-20">
+                <!-- Title -->
+                <span class="text-indigo-500 font-semibold text-2xl">
+                    About Me
+                </span>
+
+                <!-- Heading -->
+                <p class="mt-4 text-4xl font-bold text-white leading-tight">
+                    Frontend Developer with a passion for <br class="hidden sm:block">
+                    creating beautiful user experiences
+                </p>
+
+                <!-- Divider -->
+                <div class="flex justify-center my-6">
+                    <hr class="w-12 border-2 border-indigo-500">
+                </div>
+
+                <!-- Description -->
+                <p class="text-gray-300 max-w-3xl mx-auto leading-relaxed">
+                    I specialize in building responsive, accessible, and performant web
+                    applications using modern technologies. With a keen eye for design and
+                    a commitment to code quality, I create solutions that are both beautiful
+                    and functional.
+                </p>
+
+                <!-- Info Buttons -->
+                <div class="mt-6 flex flex-col sm:flex-row justify-center gap-3">
+                    <button class="bg-gray-600 text-white py-2 px-6 rounded">
+                        Alexandria, Egypt
+                    </button>
+
+                    <button class="bg-gray-600 text-white py-2 px-6 rounded">
+                        sayid.dev@gmail.com
+                    </button>
+                </div>
+
+                <!-- CTA Button -->
+                <div class="mt-8">
+                    <button class="bg-indigo-500 hover:bg-indigo-600 transition text-white py-2 px-8 rounded">
+                        Download Resume
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section class="py-16 bg-slate-950 w-full">
+        <div class="max-w-7xl mx-auto px-4">
+
+            <!-- Title -->
+            <div class="text-center mb-8">
+                <h1 class="font-bold text-4xl text-white">
+                    My <span class="text-purple-600">Skills</span>
+                </h1>
+                <p class="text-gray-300 text-lg mt-5 max-w-3xl mx-auto">
+                    I've worked with a variety of technologies in the web development world.
+                    Here's an overview of my technical skills and expertise.
+                </p>
+            </div>
+
+            <!-- Subtitle -->
+            <h2 class="text-center text-3xl text-white font-bold mb-10">
+                Core Competencies
+            </h2>
+
+            <!-- Skills Grid -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6">
+
+                <!-- HTML -->
+                <div class="flex justify-center">
+                    <div class="bg-gray-700 w-full max-w-[180px] py-6 rounded text-center text-orange-600">
+                        <i class="fa-brands fa-html5 text-4xl"></i>
+                        <h5 class="text-white font-semibold mt-2">HTML5</h5>
+                    </div>
+                </div>
+
+                <!-- CSS -->
+                <div class="flex justify-center">
+                    <div class="bg-gray-700 w-full max-w-[180px] py-6 rounded text-center text-sky-500">
+                        <i class="fa-brands fa-css3-alt text-4xl"></i>
+                        <h5 class="text-white font-semibold mt-2">CSS3</h5>
+                    </div>
+                </div>
+
+                <!-- JavaScript -->
+                <div class="flex justify-center">
+                    <div class="bg-gray-700 w-full max-w-[180px] py-6 rounded text-center">
+                        <img src="JavaScript-logo.png" class="h-10 mx-auto" alt="JavaScript">
+                        <h5 class="text-white font-semibold mt-2">JavaScript</h5>
+                    </div>
+                </div>
+
+                <!-- React -->
+                <div class="flex justify-center">
+                    <div class="bg-gray-700 w-full max-w-[180px] py-6 rounded text-center text-cyan-400">
+                        <i class="fa-brands fa-react text-4xl"></i>
+                        <h5 class="text-white font-semibold mt-2">React</h5>
+                    </div>
+                </div>
+
+                <!-- Next.js -->
+                <div class="flex justify-center">
+                    <div class="bg-gray-700 w-full max-w-[180px] py-6 rounded text-center">
+                        <img src="dango-inner-2.webp" class="h-10 mx-auto rounded-full" alt="Next.js">
+                        <h5 class="text-white font-semibold mt-2">Next.js</h5>
+                    </div>
+                </div>
+
+                <!-- Tailwind -->
+                <div class="flex justify-center">
+                    <div class="bg-gray-700 w-full max-w-[180px] py-6 rounded text-center">
+                        <img src="taolwin1.png" class="h-10 mx-auto rounded-full" alt="Tailwind CSS">
+                        <h5 class="text-white font-semibold mt-2">Tailwind CSS</h5>
+                    </div>
+                </div>
+
+                <!-- TypeScript -->
+                <div class="flex justify-center">
+                    <div class="bg-gray-700 w-full max-w-[180px] py-6 rounded text-center">
+                        <img src="TypeScript-logo.png" class="h-10 mx-auto rounded-full" alt="TypeScript">
+                        <h5 class="text-white font-semibold mt-2">TypeScript</h5>
+                    </div>
+                </div>
+
+                <!-- SQL -->
+                <div class="flex justify-center">
+                    <div class="bg-gray-700 w-full max-w-[180px] py-6 rounded text-center text-orange-500">
+                        <i class="fa-solid fa-database text-4xl"></i>
+                        <h5 class="text-white font-semibold mt-2">SQL</h5>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+    <section class="py-12 bg-slate-950">
+        <div class="max-w-6xl mx-auto px-4">
+
+            <!-- Header -->
+            <div class="text-center mb-12">
+                <h1 class="font-bold text-4xl text-white mb-4">
+                    Get In <span class="text-[#8B5CF6]">Touch</span>
+                </h1>
+                <p class="text-gray-300">
+                    Have a project in mind or want to collaborate? Feel free to reach out
+                    using the form below or through my contact information.
+                </p>
+            </div>
+
+            <!-- Content -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+
+                <!-- Contact Info -->
+                <div class="space-y-6">
+
+                    <!-- Email -->
+                    <div class="flex gap-4 items-start">
+                        <div class="bg-slate-700 w-10 h-10 flex items-center justify-center rounded text-[#8B5CF6]">
+                            <i class="fa-regular fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h2 class="text-white font-bold">Email</h2>
+                            <p class="text-gray-400">sayidally7745@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <!-- Phone -->
+                    <div class="flex gap-4 items-start">
+                        <div class="bg-slate-700 w-10 h-10 flex items-center justify-center rounded text-[#8B5CF6]">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div>
+                            <h2 class="text-white font-bold">Phone</h2>
+                            <p class="text-gray-400">+252 907 600 901</p>
+                        </div>
+                    </div>
+
+                    <!-- Location -->
+                    <div class="flex gap-4 items-start">
+                        <div class="bg-slate-700 w-10 h-10 flex items-center justify-center rounded text-[#8B5CF6]">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <h2 class="text-white font-bold">Location</h2>
+                            <p class="text-gray-400">Garowe, Puntland, Somalia</p>
+                        </div>
+                    </div>
+
+                    <!-- Social -->
+                    <div class="pt-6">
+                        <h2 class="text-white font-bold mb-3">Follow Me</h2>
+                        <div class="flex gap-3">
+                            <button class="bg-slate-700 w-10 h-10 rounded text-gray-400 hover:text-purple-400">
+                                <i class="fa-brands fa-github"></i>
+                            </button>
+                            <button class="bg-slate-700 w-10 h-10 rounded text-gray-400 hover:text-purple-400">
+                                <i class="fa-brands fa-linkedin"></i>
+                            </button>
+                            <button class="bg-slate-700 w-10 h-10 rounded text-gray-400 hover:text-purple-400">
+                                <i class="fa-brands fa-twitter"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Contact Form -->
+                <form class="space-y-6">
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-white font-semibold mb-2">Your Name</label>
+                            <input type="text" placeholder="Sayid Mohamed"
+                                class="w-full bg-slate-700 px-4 py-2 rounded text-white focus:outline-none focus:ring-2 focus:ring-purple-500" />
+                        </div>
+
+                        <div>
+                            <label class="block text-white font-semibold mb-2">Your Email</label>
+                            <input type="email" placeholder="sayidmohamed@gmail.com"
+                                class="w-full bg-slate-700 px-4 py-2 rounded text-white focus:outline-none focus:ring-2 focus:ring-purple-500" />
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-white font-semibold mb-2">Subject</label>
+                        <input type="text" placeholder="Project Inquiry"
+                            class="w-full bg-slate-700 px-4 py-2 rounded text-white focus:outline-none focus:ring-2 focus:ring-purple-500" />
+                    </div>
+
+                    <div>
+                        <label class="block text-white font-semibold mb-2">Message</label>
+                        <textarea rows="5" placeholder="Hello, I'd like to talk about..."
+                            class="w-full bg-slate-700 px-4 py-2 rounded text-white focus:outline-none focus:ring-2 focus:ring-purple-500"></textarea>
+                    </div>
+
+                    <button type="submit"
+                        class="w-full bg-[#8B5CF6] text-white font-semibold py-3 rounded hover:bg-purple-600 transition">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900">
+        <div class="max-w-6xl mx-auto px-6 py-12">
+
+            <!-- Footer Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+                <!-- Brand -->
+                <div>
+                    <h1 class="text-white font-bold text-xl mb-4">
+                        <span class="text-[#8B5CF6]">Dev</span>Portfolio
+                    </h1>
+                    <p class="text-gray-400 mb-5">
+                        A passionate frontend developer creating beautiful and functional
+                        web experiences with modern technologies.
+                    </p>
+
+                    <div class="flex gap-4 text-xl">
+                        <a href="#" class="text-gray-400 hover:text-[#8B5CF6] transition">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-[#8B5CF6] transition">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-[#8B5CF6] transition">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h2 class="text-white font-bold mb-4">Quick Links</h2>
+                    <ul class="space-y-2">
+                        <li class="text-gray-400 hover:text-[#8B5CF6] cursor-pointer">Home</li>
+                        <li class="text-gray-400 hover:text-[#8B5CF6] cursor-pointer">About</li>
+                        <li class="text-gray-400 hover:text-[#8B5CF6] cursor-pointer">Skills</li>
+                        <li class="text-gray-400 hover:text-[#8B5CF6] cursor-pointer">Projects</li>
+                        <li class="text-gray-400 hover:text-[#8B5CF6] cursor-pointer">Contact</li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h2 class="text-white font-bold mb-4">Contact</h2>
+
+                    <div class="flex items-center gap-3 mb-3">
+                        <i class="fa-regular fa-envelope text-[#8B5CF6]"></i>
+                        <span class="text-gray-400">sayidally7745@gmail.com</span>
+                    </div>
+
+                    <div class="flex items-center gap-3 mb-3">
+                        <i class="fa-solid fa-phone text-[#8B5CF6]"></i>
+                        <span class="text-gray-400">+252 907 600 901</span>
+                    </div>
+
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-location-dot text-[#8B5CF6]"></i>
+                        <span class="text-gray-400">Garowe, Puntland, Somalia</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Divider -->
+            <hr class="border-gray-700 my-10">
+
+            <!-- Copyright -->
+            <p class="text-gray-400 text-center text-sm">
+                © 2026 Sayid Mohamed. All rights reserved.
+            </p>
+
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>
